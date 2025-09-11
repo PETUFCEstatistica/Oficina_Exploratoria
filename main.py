@@ -18,6 +18,8 @@ print(f"\n{df.info()}")
 
 print(f"\n{df.head()}")
 
-print(f"\n{df.describe(include='all').T}")
+print(f"\n{df["embarked"].value_counts()}")
+
+
 
 
