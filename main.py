@@ -1,13 +1,23 @@
+import seaborn as sns 
 import pandas as pd 
-import matplotlib.pyplot as plt
-import seaborn as sns
+
+#ter uma noção previa dos dados 
+ 
+df = sns.load_dataset("titanic")
+
+#vamos deixar uma copia do dataframe para cosultas futuras
+df_original = df.copy()
 
 
-#limpar os dados 
 
-df = pd.read_csv('train.csv')
+# agora tomando uma noção dobre como estão os dados 
 
-# 12 colunas (variáveis)
+print(f"\n{df.shape}\n")
 
-print(df.info())
+print(f"\n{df.info()}")
+
+print(f"\n{df.head()}")
+
+print(f"\n{df.describe(include='all').T}")
+
 
